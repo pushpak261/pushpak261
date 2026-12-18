@@ -30,10 +30,11 @@ Java 21 · Spring Boot · Spring Security · Spring Data JPA · MySQL · React �
 
 ### [Java Transaction Ledger](https://github.com/pushpak261/java-transaction-ledger)
 
-Java 21 · Concurrent programming · Idempotency · Transaction-domain design
+Java 21 · Spring Boot · JDBC · Database transactions · Idempotency
 
 - Dependency-free, AI-assisted portfolio reference implementation with balanced journal entries, exact minor-unit arithmetic and immutable snapshots.
-- 12 executable local tests passed, including concurrent retries and competing transfers.
+- 12 core Java tests and 8 Spring Boot integration tests passed in GitHub Actions, including concurrent retries and competing transfers.
+- [Transactional REST API](https://github.com/pushpak261/java-transaction-ledger/tree/main/spring-api) demonstrates JDBC transactions, relational constraints, and database row locking using H2.
 - [Design trade-offs](https://github.com/pushpak261/java-transaction-ledger/blob/main/docs/design-notes.md) · [CI workflow](https://github.com/pushpak261/java-transaction-ledger/actions)
 
 ### [File Storage REST API](https://github.com/pushpak261/file-storage)
