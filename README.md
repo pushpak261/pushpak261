@@ -1,36 +1,75 @@
-# Pushpak Rajendra Pandharpatte
+# Pushpak Pandharpatte
 
-**Software Developer | Backend & Full-Stack Engineering**
+**Software Engineer · Java / Spring Boot · Microservices · AWS · Distributed Systems**
 
-I build web applications, REST APIs and database-backed systems with Java, Python and JavaScript. My project work spans authentication, e-commerce workflows, booking platforms and API development.
+Pune, India | [LinkedIn](https://www.linkedin.com/in/pushpak261) | [Email](mailto:pushpak262001@gmail.com)
 
-I'm open to software engineering opportunities in **backend development, full-stack development and product engineering**.
+I build backend services and full-stack applications, with professional experience delivering and maintaining enterprise microservices. My focus is reliable API design, event-driven systems, database performance, cloud deployments and maintainable code.
 
-[LinkedIn](https://www.linkedin.com/in/pushpak-pandharpatte-a75872210/) · [Email](mailto:pushpakrajendra@gmail.com)
+**Open to Software Engineer, Java Backend Engineer and Java Full-Stack Engineer opportunities.**
 
-## Selected engineering projects
+## Professional experience
 
-| Project | Engineering focus | Technologies |
-| --- | --- | --- |
-| [SportsHub](https://github.com/pushpak261/sports-club-deployed) | Sports e-commerce application with product, category, customer and order workflows; layered backend and container configuration | Java 21, Spring Boot, React, MySQL, Docker |
-| [CineBook](https://github.com/pushpak261/ticket-booking) | Movie discovery, showtimes, seat selection, booking operations and role-based administration | React, Express, Node.js, MongoDB |
-| [Inventory Management API](https://github.com/pushpak261/inventory-management) | RESTful inventory CRUD, filtering, pagination, PDF and Excel exports | Python, Django REST Framework, SQLite |
-| [Task Management API & UI](https://github.com/pushpak261/todo-app) | JWT authentication, user-scoped task management and layered API design | React, FastAPI, MongoDB |
-| [File Storage API](https://github.com/pushpak261/file-storage) | Multipart file upload, retrieval, download and deletion endpoints | Java, Spring Boot, Spring Data JPA, MySQL |
+| Role | Engineering focus |
+| --- | --- |
+| **Software Engineer · Mastek** (Jun 2026–Present) | Java/Spring Boot microservices, AWS deployments, API correctness, dependency upgrades, test coverage and production troubleshooting |
+| **Software Developer · VestalCode Softwares** (Apr 2025–Sep 2025) | Multi-tenant services, API rate limiting, asynchronous integration, OAuth2, caching, database indexing and scheduled jobs |
 
-## Technical skills
+Professional experience is summarized here without publishing client source code, credentials or internal operational details.
 
-- **Backend:** Java, Spring Boot, Spring Security, Python, FastAPI, Django REST Framework, Node.js, Express.js
-- **Frontend:** JavaScript, React, HTML, CSS
-- **Databases:** MySQL, MongoDB, SQLite
-- **Engineering:** REST APIs, JWT-based authentication, layered architecture, Git, Maven, Docker
-- **Cloud exposure:** AWS
+## Featured engineering portfolio
 
-## Additional work
+### [SportsHub — Java commerce platform](https://github.com/pushpak261/sports-club-deployed)
 
-- [React mapping case study](https://github.com/pushpak261/bynry-jobs) — searchable profiles, interactive mapping and administration.
-- [Java learning roadmap](https://github.com/pushpak261/java-roadmap) — reference notes on Java, Spring Boot and REST API fundamentals.
+Java 21 · Spring Boot · Spring Security · Spring Data JPA · MySQL · React · Docker
 
-## Let's connect
+- Transactional order processing, DTO-based APIs and JWT authentication.
+- Batch product retrieval, fetch-join queries, database indexing and Caffeine caching.
+- Paginated order filtering using JPA specifications; multi-stage container build.
+- [Engineering case study](https://github.com/pushpak261/sports-club-deployed#engineering-decisions) · [Application source](https://github.com/pushpak261/sports-club-deployed/tree/main/src)
 
-I'm interested in solving practical engineering problems and building maintainable software. For software developer opportunities, please reach out on [LinkedIn](https://www.linkedin.com/in/pushpak-pandharpatte-a75872210/) or by [email](mailto:pushpakrajendra@gmail.com).
+### [File Storage REST API](https://github.com/pushpak261/file-storage)
+
+Java 17 · Spring Boot · Spring Data JPA · MySQL
+
+Multipart upload, retrieval, download and deletion APIs with dedicated service and persistence layers.
+
+### [CineBook — Ticket booking platform](https://github.com/pushpak261/ticket-booking)
+
+React · Node.js · Express · MongoDB
+
+Movie discovery, seat selection, booking operations, role-based administration and API validation.
+
+### [Inventory Management API](https://github.com/pushpak261/inventory-management)
+
+Python · Django REST Framework · SQLite
+
+REST CRUD, pagination and filtering, with PDF and Excel exports.
+
+### [Task Management application](https://github.com/pushpak261/todo-app)
+
+React · FastAPI · MongoDB
+
+User-scoped task operations, JWT authentication and service/repository separation.
+
+## Technical toolkit
+
+| Area | Technologies and concepts |
+| --- | --- |
+| Java & backend | Java 17/21, Spring Boot, Spring MVC, JPA/Hibernate, Spring Security, REST, OAuth2/JWT |
+| Distributed systems | Microservices, Kafka, RabbitMQ, AWS SQS, rate limiting, retries, circuit breakers |
+| Data | PostgreSQL, MySQL, MongoDB, Redis, Valkey, indexing, caching |
+| Cloud & delivery | AWS, Docker, Kubernetes, Jenkins, GitHub Actions |
+| Quality & observability | JUnit, Mockito, API testing, SonarQube, Prometheus, Grafana, structured logging |
+| Frontend & AI | React, JavaScript/TypeScript, Python, FastAPI, Gemini API |
+| Fundamentals | Data structures, algorithms, object-oriented design, SOLID, LLD/HLD |
+
+## Education
+
+PG-DAC, Centre for Development of Advanced Computing (C-DAC), Mumbai · 2024
+
+B.E. Mechanical Engineering, D. Y. Patil College of Engineering, Pune · 2023
+
+---
+
+Interested in backend engineering, cloud-native services and high-scale product systems. [Let's connect on LinkedIn](https://www.linkedin.com/in/pushpak261).
