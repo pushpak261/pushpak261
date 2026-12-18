@@ -28,6 +28,14 @@ Java 21 · Spring Boot · Spring Security · Spring Data JPA · MySQL · React �
 - Paginated order filtering using JPA specifications; multi-stage container build.
 - [Engineering case study](https://github.com/pushpak261/sports-club-deployed#engineering-decisions) · [Application source](https://github.com/pushpak261/sports-club-deployed/tree/main/src)
 
+### [Java Transaction Ledger](https://github.com/pushpak261/java-transaction-ledger)
+
+Java 21 · Concurrent programming · Idempotency · Transaction-domain design
+
+- Dependency-free, AI-assisted portfolio reference implementation with balanced journal entries, exact minor-unit arithmetic and immutable snapshots.
+- 12 executable local tests passed, including concurrent retries and competing transfers.
+- [Design trade-offs](https://github.com/pushpak261/java-transaction-ledger/blob/main/docs/design-notes.md) · [CI workflow](https://github.com/pushpak261/java-transaction-ledger/actions)
+
 ### [File Storage REST API](https://github.com/pushpak261/file-storage)
 
 Java 17 · Spring Boot · Spring Data JPA · MySQL
