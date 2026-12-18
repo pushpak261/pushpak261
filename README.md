@@ -52,6 +52,12 @@ React · FastAPI · MongoDB
 
 User-scoped task operations, JWT authentication and service/repository separation.
 
+### [AI-assisted job discovery — engineering case study](case-studies/ai-job-discovery.md)
+
+Python · FastAPI · React · TypeScript · Gemini API · Docker
+
+Relevance ranking, listing deduplication, scam-risk signals, optional AI matching, provider reliability and automated test coverage. The case study documents the architecture and distinguishes recorded single-run observations from reproducible benchmarks.
+
 ## Technical toolkit
 
 | Area | Technologies and concepts |
