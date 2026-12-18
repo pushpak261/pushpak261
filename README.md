@@ -1,77 +1,36 @@
+# Pushpak Rajendra Pandharpatte
 
+**Software Developer | Backend & Full-Stack Engineering**
 
-# Hi, I'm Pushpak Pandharpatte! 
+I build web applications, REST APIs and database-backed systems with Java, Python and JavaScript. My project work spans authentication, e-commerce workflows, booking platforms and API development.
 
-  **Full Stack Developer | Java | React.js | MERN Stack | AWS**  
-    Passionate about building **scalable web applications**, contributing to **open source**, and **exploring new technologies.**
+I'm open to software engineering opportunities in **backend development, full-stack development and product engineering**.
 
----
+[LinkedIn](https://www.linkedin.com/in/pushpak-pandharpatte-a75872210/) · [Email](mailto:pushpakrajendra@gmail.com)
 
-<img align="right" alt="coding" width="300" src="https://i.pinimg.com/originals/15/22/dd/1522ddece6c1e3ab7ee15871255d3ec8.gif">
+## Selected engineering projects
 
-## 🚀 Languages & Technologies
+| Project | Engineering focus | Technologies |
+| --- | --- | --- |
+| [SportsHub](https://github.com/pushpak261/sports-club-deployed) | Sports e-commerce application with product, category, customer and order workflows; layered backend and container configuration | Java 21, Spring Boot, React, MySQL, Docker |
+| [CineBook](https://github.com/pushpak261/ticket-booking) | Movie discovery, showtimes, seat selection, booking operations and role-based administration | React, Express, Node.js, MongoDB |
+| [Inventory Management API](https://github.com/pushpak261/inventory-management) | RESTful inventory CRUD, filtering, pagination, PDF and Excel exports | Python, Django REST Framework, SQLite |
+| [Task Management API & UI](https://github.com/pushpak261/todo-app) | JWT authentication, user-scoped task management and layered API design | React, FastAPI, MongoDB |
+| [File Storage API](https://github.com/pushpak261/file-storage) | Multipart file upload, retrieval, download and deletion endpoints | Java, Spring Boot, Spring Data JPA, MySQL |
 
-<p>
-<a href="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="42" height="42" />
-</a>
-<a href="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="42" height="42" />
-</a>
-<a href="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React.js" width="42" height="42" />
-</a>
-<a href="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="42" height="42" />
-</a>
-<a href="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="42" height="42" />
-</a>
-<a href="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="42" height="42" />
-</a>
-<a href="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="42" height="42" />
-</a>
-<a href="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="42" height="42" />
-</a>
-</p>
+## Technical skills
 
----
+- **Backend:** Java, Spring Boot, Spring Security, Python, FastAPI, Django REST Framework, Node.js, Express.js
+- **Frontend:** JavaScript, React, HTML, CSS
+- **Databases:** MySQL, MongoDB, SQLite
+- **Engineering:** REST APIs, JWT-based authentication, layered architecture, Git, Maven, Docker
+- **Cloud exposure:** AWS
 
-## 🔥 Featured Projects
+## Additional work
 
-### **Sports Club System** | *React.js, Spring Boot, MySQL, AWS*
-🛍️ Full-stack **sports eCommerce system** with secure payments & order management.
+- [React mapping case study](https://github.com/pushpak261/bynry-jobs) — searchable profiles, interactive mapping and administration.
+- [Java learning roadmap](https://github.com/pushpak261/java-roadmap) — reference notes on Java, Spring Boot and REST API fundamentals.
 
----
+## Let's connect
 
-## 📊 GitHub Stats
-
-<p>
-<img align="center" src="https://github-readme-stats.vercel.app/api?username=pushpak261&show_icons=true&theme=tokyonight" alt="Pushpak's GitHub Stats" />
-</p>
-
-<p>
-<img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=pushpak261&theme=tokyonight" alt="GitHub Streak" />
-</p>
-
-<p>
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=pushpak261&show_icons=true&locale=en&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
----
-
-## ⚡ Connect with Me
-<p>
-<a href="https://www.linkedin.com/in/pushpak-pandharpatte/">
-<img src="https://img.shields.io/badge/LinkedIn-0a77b6?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-</p>
-
-📫 **Email:** pushpakrajendra@gmail.com
-
----
-
-⭐ **If you like my work, consider giving a star!** 🚀
+I'm interested in solving practical engineering problems and building maintainable software. For software developer opportunities, please reach out on [LinkedIn](https://www.linkedin.com/in/pushpak-pandharpatte-a75872210/) or by [email](mailto:pushpakrajendra@gmail.com).
