@@ -10,11 +10,11 @@ Open to Java backend and full-stack roles. [LinkedIn](https://www.linkedin.com/i
 
 ### [PayStream](https://github.com/pushpak261/java-transaction-ledger) · Event-driven payments
 
-**Java 21 · Spring Boot · PostgreSQL · Apache Kafka · Docker Compose**
+**Java 21 · Spring Boot · Spring Security · PostgreSQL · Apache Kafka · Flyway · Docker Compose**
 
 If a client times out and retries a payment, the account should be debited only once. PayStream’s Spring Boot API returns the original receipt when the same request arrives with the same idempotency key.
 
-In the [Docker Compose test](https://github.com/pushpak261/java-transaction-ledger/actions/runs/50427158486), the client submits the same simulated ₹12.50 transfer twice. The test waits for Kafka delivery, then checks that account activity shows **one transfer totaling ₹12.50**. Separate tests cover rollback and duplicate event delivery.
+In the [Docker Compose test](https://github.com/pushpak261/java-transaction-ledger/actions/runs/50451434999), the client submits the same simulated ₹12.50 transfer twice. The test waits for Kafka delivery, then checks that account activity shows **one transfer totaling ₹12.50**. Separate tests verify rollback, duplicate event delivery, concurrent payments, and that customers cannot debit another account. Flyway migration tests preserve existing balances and journal entries across schema upgrades.
 
 [Transfer service](https://github.com/pushpak261/java-transaction-ledger/blob/main/spring-api/src/main/java/dev/portfolio/ledger/api/TransferService.java) · [Outbox relay](https://github.com/pushpak261/java-transaction-ledger/blob/main/spring-api/src/main/java/dev/portfolio/ledger/api/EventRelay.java) · [Integration tests](https://github.com/pushpak261/java-transaction-ledger/blob/main/spring-api/src/test/java/dev/portfolio/ledger/api/LedgerIntegrationTest.java) · [Run with Kafka](https://github.com/pushpak261/java-transaction-ledger/tree/main/spring-api#postgresql-and-kafka) · [CI results](https://github.com/pushpak261/java-transaction-ledger/actions/workflows/spring-api-ci.yml)
 
