@@ -19,6 +19,14 @@ Professional experience is summarized here without publishing client source code
 
 ## Featured engineering portfolio
 
+### [AI-Assisted Job Discovery & Listing Risk Analysis](https://github.com/pushpak261/ai-job-discovery)
+
+Python · FastAPI · React · TypeScript · Gemini API · Docker
+
+Public portfolio edition with reviewed original skill-evidence and TF-IDF modules, an offline FastAPI demo, synthetic listings and [12 passing tests in GitHub Actions](https://github.com/pushpak261/ai-job-discovery/actions/runs/50422284887). The [sanitized full application source](https://github.com/pushpak261/ai-job-discovery/tree/main/job-discovery-platform) includes the React/TypeScript dashboard, FastAPI backend, optional Gemini integration, modular services and original test suites. Private operational data and history are excluded.
+
+[Runnable source](https://github.com/pushpak261/ai-job-discovery) · [Original architecture case study](case-studies/ai-job-discovery.md) · [Automated checks](https://github.com/pushpak261/ai-job-discovery/actions)
+
 ### [SportsHub — Java commerce platform](https://github.com/pushpak261/sports-club-deployed)
 
 Java 21 · Spring Boot · Spring Security · Spring Data JPA · MySQL · React · Docker
@@ -37,28 +45,6 @@ Java 21 · Spring Boot · JDBC · Database transactions · Idempotency
 - 12 core Java tests and 8 Spring Boot integration tests passed in GitHub Actions, including concurrent retries and competing transfers.
 - [Transactional REST API](https://github.com/pushpak261/java-transaction-ledger/tree/main/spring-api) demonstrates JDBC transactions, relational constraints, and database row locking using H2.
 - [Design trade-offs](https://github.com/pushpak261/java-transaction-ledger/blob/main/docs/design-notes.md) · [CI workflow](https://github.com/pushpak261/java-transaction-ledger/actions)
-
-### [File Storage REST API](https://github.com/pushpak261/file-storage)
-
-Java 17 · Spring Boot · Spring Data JPA · MySQL
-
-Multipart upload, retrieval, download and deletion APIs with dedicated service and persistence layers.
-
-- [Hardening proposal](https://github.com/pushpak261/file-storage/pull/1): filename validation, generated storage paths, duplicate handling, and environment-based configuration; [CI passed](https://github.com/pushpak261/file-storage/actions/runs/50421247561) (draft, pending deployment review).
-
-### [Inventory Management API](https://github.com/pushpak261/inventory-management)
-
-Python · Django REST Framework · SQLite
-
-REST CRUD, pagination and filtering, with PDF and Excel exports. Reproducible dependency setup and four API regression tests; [CI passed](https://github.com/pushpak261/inventory-management/actions/runs/50421473712).
-
-### [AI-Assisted Job Discovery & Listing Risk Analysis](https://github.com/pushpak261/ai-job-discovery)
-
-Python · FastAPI · React · TypeScript · Gemini API · Docker
-
-Public portfolio edition with reviewed original skill-evidence and TF-IDF modules, an offline FastAPI demo, synthetic listings and [12 passing tests in GitHub Actions](https://github.com/pushpak261/ai-job-discovery/actions/runs/50422284887). The [sanitized full application source](https://github.com/pushpak261/ai-job-discovery/tree/main/job-discovery-platform) includes the React/TypeScript dashboard, FastAPI backend, optional Gemini integration, modular services and original test suites. Private operational data and history are excluded.
-
-[Runnable source](https://github.com/pushpak261/ai-job-discovery) · [Original architecture case study](case-studies/ai-job-discovery.md) · [Automated checks](https://github.com/pushpak261/ai-job-discovery/actions)
 
 ## Technical toolkit
 
