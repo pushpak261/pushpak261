@@ -22,15 +22,15 @@ The [k6 CI benchmark](https://github.com/pushpak261/java-transaction-ledger/acti
 
 [Transfer service](https://github.com/pushpak261/java-transaction-ledger/blob/main/spring-api/src/main/java/dev/portfolio/ledger/api/TransferService.java) · [Outbox relay](https://github.com/pushpak261/java-transaction-ledger/blob/main/spring-api/src/main/java/dev/portfolio/ledger/api/EventRelay.java) · [Integration tests](https://github.com/pushpak261/java-transaction-ledger/blob/main/spring-api/src/test/java/dev/portfolio/ledger/api/LedgerIntegrationTest.java) · [Run with Kafka](https://github.com/pushpak261/java-transaction-ledger/tree/main/spring-api#postgresql-and-kafka) · [CI results](https://github.com/pushpak261/java-transaction-ledger/actions/workflows/spring-api-ci.yml)
 
-### [SportsHub](https://github.com/pushpak261/sports-club-deployed)
+### [SportsHub](https://github.com/pushpak261/sports-club-deployed) · Commerce and order processing
 
-**Spring Boot · React · MySQL · Spring Data JPA · Docker**
+**Java 21 · Spring Boot · React · MySQL · Redis · Kafka · Flyway · Docker · Kubernetes**
 
-SportsHub is a React storefront with a Spring Boot commerce API. Checkout calculates prices from the catalog and reserves inventory in a single transaction. Product rows are locked in ID order; duplicate cart lines cannot bypass the stock limit.
+Checkout calculates prices from the catalog and reserves stock in the same transaction as the order. Product rows are locked in ID order, while customer-scoped idempotency keys prevent retries from creating duplicate reservations. Cancelling a pending item restores stock once.
 
-A database integration test submits 40 purchase attempts for 10 available units with eight concurrent workers and checks for exactly 10 persisted orders, zero stock and correct totals. Other tests check rollback on insufficient stock, public registration privilege escalation and admin-only inventory updates. The CI workflow runs the inventory suite against MySQL 8.
+The database tests put 40 purchase attempts against 10 available units and verify 10 committed orders. The [platform CI job](https://github.com/pushpak261/sports-club-deployed/actions/runs/50457148229/job/155688182354) exercised Redis cache eviction and quota enforcement, Kafka delivery through a transactional outbox, Flyway migrations, authorization, cancellation and Prometheus/Grafana. A four-user k6 run completed **160/160 checks, zero HTTP failures and 67.83 ms p95**; the database retained exactly 80 new benchmark orders with 20 units left. These are disposable CI results, not production capacity claims.
 
-[Checkout code](https://github.com/pushpak261/sports-club-deployed/blob/main/src/main/java/com/ecommerce/sportshub/service/impl/OrderItemServiceImpl.java) · [Concurrency tests](https://github.com/pushpak261/sports-club-deployed/blob/main/src/test/java/com/ecommerce/sportshub/service/impl/InventoryIntegrationTest.java) · [CI results](https://github.com/pushpak261/sports-club-deployed/actions/workflows/checkout-tests.yml)
+[Checkout service](https://github.com/pushpak261/sports-club-deployed/blob/main/src/main/java/com/ecommerce/sportshub/service/impl/OrderItemServiceImpl.java) · [MySQL integration tests](https://github.com/pushpak261/sports-club-deployed/blob/main/src/test/java/com/ecommerce/sportshub/service/impl/InventoryIntegrationTest.java) · [Operations guide](https://github.com/pushpak261/sports-club-deployed/blob/main/ops/README.md) · [CI](https://github.com/pushpak261/sports-club-deployed/actions/workflows/checkout-tests.yml)
 
 ### [AI Job Discovery](https://github.com/pushpak261/ai-job-discovery)
 
