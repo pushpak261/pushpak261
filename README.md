@@ -8,13 +8,13 @@ Open to Java backend and full-stack roles. [LinkedIn](https://www.linkedin.com/i
 
 ## Selected projects
 
-### [PayStream](https://github.com/pushpak261/java-transaction-ledger)
+### [PayStream](https://github.com/pushpak261/java-transaction-ledger) · Event-driven payments
 
 **Java 21 · Spring Boot · PostgreSQL · Apache Kafka · Docker Compose**
 
-What happens if the broker goes offline just as a transfer completes? PayStream saves the balance changes, journal entries and a pending event in one SQL transaction. A background worker delivers the event later. The balance is available immediately, while the activity view can take longer to catch up.
+If a client times out and retries a payment, the account should be debited only once. PayStream’s Spring Boot API returns the original receipt when the same request arrives with the same idempotency key.
 
-The tests simulate a lost acknowledgement and a failed database write. One checks that repeated delivery counts a transfer once. The other checks that a transfer rolls back if its event cannot be saved. This is a local simulation using fictional accounts.
+In the [Docker Compose test](https://github.com/pushpak261/java-transaction-ledger/actions/runs/50427158486), the client submits the same simulated ₹12.50 transfer twice. The test waits for Kafka delivery, then checks that account activity shows **one transfer totaling ₹12.50**. Separate tests cover rollback and duplicate event delivery.
 
 [Transfer service](https://github.com/pushpak261/java-transaction-ledger/blob/main/spring-api/src/main/java/dev/portfolio/ledger/api/TransferService.java) · [Outbox relay](https://github.com/pushpak261/java-transaction-ledger/blob/main/spring-api/src/main/java/dev/portfolio/ledger/api/EventRelay.java) · [Integration tests](https://github.com/pushpak261/java-transaction-ledger/blob/main/spring-api/src/test/java/dev/portfolio/ledger/api/LedgerIntegrationTest.java) · [Run with Kafka](https://github.com/pushpak261/java-transaction-ledger/tree/main/spring-api#postgresql-and-kafka) · [CI results](https://github.com/pushpak261/java-transaction-ledger/actions/workflows/spring-api-ci.yml)
 
