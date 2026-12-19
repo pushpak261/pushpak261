@@ -43,23 +43,17 @@ Java 17 · Spring Boot · Spring Data JPA · MySQL
 
 Multipart upload, retrieval, download and deletion APIs with dedicated service and persistence layers.
 
-### [CineBook — Ticket booking platform](https://github.com/pushpak261/ticket-booking)
-
-React · Node.js · Express · MongoDB
-
-Movie discovery, seat selection, booking operations, role-based administration and API validation.
-
 ### [Inventory Management API](https://github.com/pushpak261/inventory-management)
 
 Python · Django REST Framework · SQLite
 
 REST CRUD, pagination and filtering, with PDF and Excel exports.
 
-### [Task Management application](https://github.com/pushpak261/todo-app)
+### [Interactive map and profile explorer](https://github.com/pushpak261/bynry-jobs)
 
-React · FastAPI · MongoDB
+React · Leaflet · Geocoding
 
-User-scoped task operations, JWT authentication and service/repository separation.
+Searchable profiles, geographic visualization, interactive map navigation and profile administration.
 
 ### [AI-assisted job discovery — engineering case study](case-studies/ai-job-discovery.md)
 
