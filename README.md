@@ -32,15 +32,15 @@ The database tests put 40 purchase attempts against 10 available units and verif
 
 [Checkout service](https://github.com/pushpak261/sports-club-deployed/blob/main/src/main/java/com/ecommerce/sportshub/service/impl/OrderItemServiceImpl.java) · [MySQL integration tests](https://github.com/pushpak261/sports-club-deployed/blob/main/src/test/java/com/ecommerce/sportshub/service/impl/InventoryIntegrationTest.java) · [Operations guide](https://github.com/pushpak261/sports-club-deployed/blob/main/ops/README.md) · [CI](https://github.com/pushpak261/sports-club-deployed/actions/workflows/checkout-tests.yml)
 
-### [AI Job Discovery](https://github.com/pushpak261/ai-job-discovery) · Explainable job retrieval
+### [AI Job Discovery](https://github.com/pushpak261/ai-job-discovery) · Explainable retrieval platform
 
-**Python · FastAPI · React · TypeScript · BM25 · TF-IDF**
+**Python · FastAPI · React · TypeScript · BM25 · Qdrant · Redis Streams · Docker · Prometheus**
 
-The versioned ranking API combines BM25 retrieval with structured skill coverage. Listing copies retain per-skill source IDs; conflicting requirements trigger review, while independent listing-risk signals remain visible. Distinct requisition IDs prevent incorrectly merging openings at the same company.
+Job listings often describe the same opening differently. The ranking service combines lexical and semantic retrieval with structured skill coverage, preserves source IDs behind evidence, and surfaces conflicting requirements separately. A versioned API returns exact source quotations with character offsets rather than inventing qualifications. The default offline encoder uses curated concepts; learned embeddings and local LLM drafts are optional.
 
-A reproducible evaluation compares the original TF-IDF baseline and hybrid model on 12 fictional listings with four hand-authored profiles. It reports nDCG@5, recall and reciprocal rank, including per-profile top-five results. The benchmark is a small regression fixture, not a measure of recruiter decisions or real-world accuracy.
+In the [platform CI run](https://github.com/pushpak261/ai-job-discovery/actions/runs/50459934257/job/155696971336), Qdrant performed batch-scoped vector retrieval and an abandoned Redis Streams job was reclaimed by a worker. Tests checked idempotency, credential isolation, expiration, rate limiting and exact citations. A four-client benchmark completed **40/40 requests, zero failures and 56 ms p95** using fictional listings and the offline encoder. The separate [evaluation fixtures](https://github.com/pushpak261/ai-job-discovery/tree/main/evaluation) compare TF-IDF, BM25/skill ranking and curated concept paraphrases; these small synthetic tests are not real-world hiring accuracy measurements.
 
-[Hybrid ranker](https://github.com/pushpak261/ai-job-discovery/blob/main/job_discovery/ranking.py) · [Evaluation](https://github.com/pushpak261/ai-job-discovery/tree/main/evaluation) · [Ranking tests](https://github.com/pushpak261/ai-job-discovery/blob/main/tests/test_hybrid_ranking.py) · [Full application](https://github.com/pushpak261/ai-job-discovery/tree/main/job-discovery-platform)
+[Semantic retrieval](https://github.com/pushpak261/ai-job-discovery/blob/main/job_discovery/semantic.py) · [Queue implementation](https://github.com/pushpak261/ai-job-discovery/blob/main/job_discovery/queue.py) · [Operations guide](https://github.com/pushpak261/ai-job-discovery/blob/main/ops/discovery/README.md) · [CI](https://github.com/pushpak261/ai-job-discovery/actions/workflows/ci.yml)
 
 ## Experience
 
