@@ -1,28 +1,40 @@
 # Pushpak Pandharpatte
 
-I’m a software engineer in Pune. I work on Java and Spring Boot services at Mastek, where my work includes deploying to AWS and troubleshooting production issues.
+**Java backend and full-stack engineer · Pune, India**
 
-I’m open to backend and full-stack roles. [LinkedIn](https://www.linkedin.com/in/pushpak261) · [Email](mailto:pushpak262001@gmail.com)
+I work on Spring Boot microservices at Mastek, where I deploy services to AWS and troubleshoot production issues. My projects explore problems I care about in backend work, especially how to keep data consistent when a request fails or gets retried.
 
-## Projects
+Open to Java backend and full-stack roles. [LinkedIn](https://www.linkedin.com/in/pushpak261) · [Email](mailto:pushpak262001@gmail.com)
 
-### [SportsHub](https://github.com/pushpak261/sports-club-deployed)
-
-A sports store built with Spring Boot, MySQL and React. One bug in checkout let the browser set the order total. The order service now fetches the products in one batch and calculates each line from the catalog price. The regression test sends a total of 0.01 and checks that the order saved by the service comes to 37.05.
-
-[Order service](https://github.com/pushpak261/sports-club-deployed/blob/main/src/main/java/com/ecommerce/sportshub/service/impl/OrderItemServiceImpl.java) · [Checkout tests](https://github.com/pushpak261/sports-club-deployed/blob/main/src/test/java/com/ecommerce/sportshub/service/impl/CheckoutTest.java)
+## Selected projects
 
 ### [Java Transaction Ledger](https://github.com/pushpak261/java-transaction-ledger)
 
-What happens if a transfer succeeds but the client times out? In this Java 21 simulation, retrying the same request with the same key returns the first receipt. The tests also cover two withdrawals competing for the same balance. A separate Spring Boot version uses JDBC transactions and row locks.
+**Java 21 · Spring Boot · REST · JDBC · SQL · H2**
 
-[Concurrency tests](https://github.com/pushpak261/java-transaction-ledger/blob/main/src/test/java/dev/portfolio/ledger/LedgerTest.java) · [Try the REST API](https://github.com/pushpak261/java-transaction-ledger/tree/main/spring-api) · [Design notes](https://github.com/pushpak261/java-transaction-ledger/blob/main/docs/design-notes.md)
+A transfer can fail after both balances have changed. In the simulation’s rollback test, a temporary database constraint deliberately rejects the last journal entry. The integration test checks that both balances return to their starting values and that no partial receipt or debit survives. It then retries the transfer twice with the same key and checks that the money moves once.
+
+The API locks one shared database row for each transfer. That makes competing withdrawals easy to reason about, but it also makes unrelated transfers wait for each other.
+
+[Transfer service](https://github.com/pushpak261/java-transaction-ledger/blob/main/spring-api/src/main/java/dev/portfolio/ledger/api/TransferService.java) · [SQL schema](https://github.com/pushpak261/java-transaction-ledger/blob/main/spring-api/src/main/resources/schema.sql) · [Rollback and concurrency tests](https://github.com/pushpak261/java-transaction-ledger/blob/main/spring-api/src/test/java/dev/portfolio/ledger/api/LedgerIntegrationTest.java) · [Passing test run](https://github.com/pushpak261/java-transaction-ledger/actions/runs/50426309257) · [Run the API](https://github.com/pushpak261/java-transaction-ledger/tree/main/spring-api)
+
+### [SportsHub](https://github.com/pushpak261/sports-club-deployed)
+
+**Spring Boot · React · MySQL · Spring Data JPA · Docker**
+
+In an earlier version of checkout, the browser could set the order total. The server now loads the distinct products in one batch and calculates each line from the catalog price. The test sends 0.01 for three units priced at 12.35 each and checks that the order passed to the repository totals **37.05**.
+
+For order history, the API uses JPA specifications to combine filters and a fetch join to load a customer’s orders with their products.
+
+[Checkout code](https://github.com/pushpak261/sports-club-deployed/blob/main/src/main/java/com/ecommerce/sportshub/service/impl/OrderItemServiceImpl.java) · [Regression tests](https://github.com/pushpak261/sports-club-deployed/blob/main/src/test/java/com/ecommerce/sportshub/service/impl/CheckoutTest.java) · [Customer query](https://github.com/pushpak261/sports-club-deployed/blob/main/src/main/java/com/ecommerce/sportshub/repository/UserRepo.java) · [Docker build](https://github.com/pushpak261/sports-club-deployed/blob/main/Dockerfile)
 
 ### [AI Job Discovery](https://github.com/pushpak261/ai-job-discovery)
 
-A Python and React app for comparing job listings with a skills profile. A tricky case is when two copies of a listing disagree. If only one mentions a registration fee, dropping that copy can hide the warning. The offline ranker checks both descriptions and shows which listings contributed to the result.
+**Python · FastAPI · React · TypeScript · TF-IDF**
 
-[Ranking code](https://github.com/pushpak261/ai-job-discovery/blob/main/job_discovery/pipeline.py) · [Duplicate tests](https://github.com/pushpak261/ai-job-discovery/blob/main/tests/test_duplicates.py) · [Full application](https://github.com/pushpak261/ai-job-discovery/tree/main/job-discovery-platform) · [Case study](case-studies/ai-job-discovery.md)
+Two copies of a job listing can disagree. If only one mentions a registration fee, keeping the first copy could hide the warning. The offline ranker scores one representative per group, checks every description for warnings and returns the source IDs. A test runs all six orderings of a three-listing example and compares the complete results.
+
+[Ranking pipeline](https://github.com/pushpak261/ai-job-discovery/blob/main/job_discovery/pipeline.py) · [Duplicate tests](https://github.com/pushpak261/ai-job-discovery/blob/main/tests/test_duplicates.py) · [Full application](https://github.com/pushpak261/ai-job-discovery/tree/main/job-discovery-platform) · [Case study](case-studies/ai-job-discovery.md)
 
 ## Experience
 
