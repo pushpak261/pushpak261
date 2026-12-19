@@ -32,13 +32,15 @@ The database tests put 40 purchase attempts against 10 available units and verif
 
 [Checkout service](https://github.com/pushpak261/sports-club-deployed/blob/main/src/main/java/com/ecommerce/sportshub/service/impl/OrderItemServiceImpl.java) · [MySQL integration tests](https://github.com/pushpak261/sports-club-deployed/blob/main/src/test/java/com/ecommerce/sportshub/service/impl/InventoryIntegrationTest.java) · [Operations guide](https://github.com/pushpak261/sports-club-deployed/blob/main/ops/README.md) · [CI](https://github.com/pushpak261/sports-club-deployed/actions/workflows/checkout-tests.yml)
 
-### [AI Job Discovery](https://github.com/pushpak261/ai-job-discovery)
+### [AI Job Discovery](https://github.com/pushpak261/ai-job-discovery) · Explainable job retrieval
 
-**Python · FastAPI · React · TypeScript · TF-IDF**
+**Python · FastAPI · React · TypeScript · BM25 · TF-IDF**
 
-Two copies of a job listing can disagree. If only one mentions a registration fee, keeping the first copy could hide the warning. The offline ranker scores one representative per group, checks every description for warnings and returns the source IDs. A test runs all six orderings of a three-listing example and compares the complete results.
+The versioned ranking API combines BM25 retrieval with structured skill coverage. Listing copies retain per-skill source IDs; conflicting requirements trigger review, while independent listing-risk signals remain visible. Distinct requisition IDs prevent incorrectly merging openings at the same company.
 
-[Ranking pipeline](https://github.com/pushpak261/ai-job-discovery/blob/main/job_discovery/pipeline.py) · [Duplicate tests](https://github.com/pushpak261/ai-job-discovery/blob/main/tests/test_duplicates.py) · [Full application](https://github.com/pushpak261/ai-job-discovery/tree/main/job-discovery-platform) · [Case study](case-studies/ai-job-discovery.md)
+A reproducible evaluation compares the original TF-IDF baseline and hybrid model on 12 fictional listings with four hand-authored profiles. It reports nDCG@5, recall and reciprocal rank, including per-profile top-five results. The benchmark is a small regression fixture, not a measure of recruiter decisions or real-world accuracy.
+
+[Hybrid ranker](https://github.com/pushpak261/ai-job-discovery/blob/main/job_discovery/ranking.py) · [Evaluation](https://github.com/pushpak261/ai-job-discovery/tree/main/evaluation) · [Ranking tests](https://github.com/pushpak261/ai-job-discovery/blob/main/tests/test_hybrid_ranking.py) · [Full application](https://github.com/pushpak261/ai-job-discovery/tree/main/job-discovery-platform)
 
 ## Experience
 
