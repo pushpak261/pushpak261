@@ -56,7 +56,7 @@ REST CRUD, pagination and filtering, with PDF and Excel exports. Reproducible de
 
 Python · FastAPI · React · TypeScript · Gemini API · Docker
 
-Public portfolio edition with reviewed original skill-evidence and TF-IDF modules, an offline FastAPI demo, synthetic listings and [12 passing tests in GitHub Actions](https://github.com/pushpak261/ai-job-discovery/actions/runs/50422284887). The full private project includes optional AI matching, provider reliability and dashboard workflows.
+Public portfolio edition with reviewed original skill-evidence and TF-IDF modules, an offline FastAPI demo, synthetic listings and [12 passing tests in GitHub Actions](https://github.com/pushpak261/ai-job-discovery/actions/runs/50422284887). The [sanitized full application source](https://github.com/pushpak261/ai-job-discovery/tree/main/full-app) includes the React/TypeScript dashboard, FastAPI backend, optional Gemini integration, modular services and original test suites. Private operational data and history are excluded.
 
 [Runnable source](https://github.com/pushpak261/ai-job-discovery) · [Original architecture case study](case-studies/ai-job-discovery.md) · [Automated checks](https://github.com/pushpak261/ai-job-discovery/actions)
 
