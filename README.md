@@ -6,6 +6,8 @@ I work on Spring Boot microservices at Mastek, deploying services to AWS and tro
 
 [LinkedIn](https://www.linkedin.com/in/pushpak261) · [Email](mailto:pushpak262001@gmail.com)
 
+[Interactive browser demos](https://pushpak261.github.io/pushpak261/) — fictional data; no hosted backend.
+
 ## Selected projects
 
 | Project | Engineering focus | Evidence |
