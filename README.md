@@ -27,6 +27,7 @@ Java 21 · Spring Boot · Spring Security · Spring Data JPA · MySQL · React �
 - Batch product retrieval, fetch-join queries, database indexing and Caffeine caching.
 - Paginated order filtering using JPA specifications; multi-stage container build.
 - [Engineering case study](https://github.com/pushpak261/sports-club-deployed#engineering-decisions) · [Application source](https://github.com/pushpak261/sports-club-deployed/tree/main/src)
+- [Order-correctness proposal](https://github.com/pushpak261/sports-club-deployed/pull/1) with regression tests and [successful CI](https://github.com/pushpak261/sports-club-deployed/actions/runs/50360449509) (draft, pending business-rule review).
 
 ### [Java Transaction Ledger](https://github.com/pushpak261/java-transaction-ledger)
 
@@ -42,6 +43,8 @@ Java 21 · Spring Boot · JDBC · Database transactions · Idempotency
 Java 17 · Spring Boot · Spring Data JPA · MySQL
 
 Multipart upload, retrieval, download and deletion APIs with dedicated service and persistence layers.
+
+- [Hardening proposal](https://github.com/pushpak261/file-storage/pull/1): filename validation, generated storage paths, duplicate handling, and environment-based configuration; [CI passed](https://github.com/pushpak261/file-storage/actions/runs/50421247561) (draft, pending deployment review).
 
 ### [Inventory Management API](https://github.com/pushpak261/inventory-management)
 
