@@ -1,28 +1,35 @@
 # Pushpak Pandharpatte
 
-**Java backend and full-stack engineer · Pune, India**
+**Software Engineer at Mastek | Java Backend · Spring Boot · Microservices · AWS**
 
-I work on Spring Boot microservices at Mastek, deploying services to AWS and troubleshooting production issues. My portfolio explores transactional consistency, retries, inventory concurrency and explainable search.
+I deploy and troubleshoot Spring Boot services at work. My portfolio explores how systems behave when requests are retried, inventory is contested, events arrive twice or search results need evidence.
 
-[LinkedIn](https://www.linkedin.com/in/pushpak261) · [Email](mailto:pushpak262001@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/pushpak261) · [Email](mailto:pushpak262001@gmail.com) · [Interactive portfolio](https://pushpak261.github.io/pushpak261/) · [Technical review guide](engineering-review.md)
 
-[Interactive browser demos](https://pushpak261.github.io/pushpak261/) — fictional data; no hosted backend.
+## Selected engineering projects
 
-## Selected projects
-
-| Project | Engineering focus | Evidence |
+| Project | Design decision | Inspect the implementation |
 | --- | --- | --- |
-| [PayStream](https://github.com/pushpak261/paystream) | Java 21, Spring Boot, PostgreSQL, Kafka: idempotent payments, transactional outbox, replay-safe consumer and row locking. | [CI](https://github.com/pushpak261/paystream/actions/runs/50451976115) · [Operations](https://github.com/pushpak261/paystream/blob/main/docs/operations.md) |
-| [Sports Club](https://github.com/pushpak261/sports-club) | Spring Boot, React, MySQL, Redis, Kafka: transactional inventory, retry-safe checkout, cache eviction and order events. | [CI](https://github.com/pushpak261/sports-club/actions/runs/50457320660) · [Operations](https://github.com/pushpak261/sports-club/blob/main/ops/README.md) |
-| [AI Job Discovery](https://github.com/pushpak261/ai-job-discovery) | Python, FastAPI, React, BM25, Qdrant, Redis Streams: ranked retrieval, exact source citations and worker recovery. | [CI](https://github.com/pushpak261/ai-job-discovery/actions/runs/50459934257) · [Case study](case-studies/ai-job-discovery.md) |
+| **[PayStream](https://github.com/pushpak261/paystream)** | Payments must debit once even when the client retries or Kafka redelivers. Java 21, Spring Boot, PostgreSQL, transactional outbox. | [Transfer service](https://github.com/pushpak261/paystream/blob/main/spring-api/src/main/java/dev/portfolio/ledger/api/TransferService.java) · [Integration tests](https://github.com/pushpak261/paystream/blob/main/spring-api/src/test/java/dev/portfolio/ledger/api/LedgerIntegrationTest.java) · [Demo](https://pushpak261.github.io/pushpak261/#paystream) |
+| **[Sports Club](https://github.com/pushpak261/sports-club)** | Checkout must reserve stock atomically without overselling. React, Spring Boot, MySQL, Redis and Kafka. | [Checkout service](https://github.com/pushpak261/sports-club/blob/main/src/main/java/com/ecommerce/sportshub/service/impl/OrderItemServiceImpl.java) · [Inventory tests](https://github.com/pushpak261/sports-club/blob/main/src/test/java/com/ecommerce/sportshub/service/impl/InventoryIntegrationTest.java) · [Demo](https://pushpak261.github.io/pushpak261/#sports-club) |
+| **[AI Job Discovery](https://github.com/pushpak261/ai-job-discovery)** | Retrieval must preserve exact evidence and recover abandoned jobs. Python, FastAPI, BM25, Qdrant, Redis Streams and React. | [Semantic retrieval](https://github.com/pushpak261/ai-job-discovery/blob/main/job_discovery/semantic.py) · [Semantic tests](https://github.com/pushpak261/ai-job-discovery/blob/main/tests/test_semantic.py) · [Demo](https://pushpak261.github.io/pushpak261/#ai-job-discovery) |
 
-### Verified engineering results
+## Reproducible evidence
 
-- **PayStream:** 200/200 retry receipt checks, 0 HTTP failures, 17.61 ms p95 in a four-user CI replay benchmark.
-- **Sports Club:** concurrency tests verify that 40 purchase attempts cannot oversell 10 units; a platform benchmark completed 160/160 checks.
-- **AI Job Discovery:** 40/40 synthetic retrieval requests, 0 failures, 56 ms p95 using Qdrant and the offline concept encoder.
+| Project | Controlled CI result | Checks |
+| --- | --- | --- |
+| PayStream | [200/200 retry checks; 0/201 HTTP failures; p95 17.61 ms](https://github.com/pushpak261/paystream/actions/runs/50451976115) | [![Spring API](https://github.com/pushpak261/paystream/actions/workflows/spring-api-ci.yml/badge.svg)](https://github.com/pushpak261/paystream/actions/workflows/spring-api-ci.yml) |
+| Sports Club | [40 purchase attempts against 10 units; 160/160 benchmark checks](https://github.com/pushpak261/sports-club/actions/runs/50457320660) | [![Checkout](https://github.com/pushpak261/sports-club/actions/workflows/checkout-tests.yml/badge.svg)](https://github.com/pushpak261/sports-club/actions/workflows/checkout-tests.yml) |
+| AI Job Discovery | [40/40 synthetic retrieval requests; 0 failures; p95 56 ms](https://github.com/pushpak261/ai-job-discovery/actions/runs/50459934257) | [![Discovery](https://github.com/pushpak261/ai-job-discovery/actions/workflows/ci.yml/badge.svg)](https://github.com/pushpak261/ai-job-discovery/actions/workflows/ci.yml) |
 
-These results are from controlled CI fixtures, not production throughput. The repositories include local Docker and deployment configuration; no paid cloud backend is deployed.
+These are small, controlled test workloads, not production throughput or hiring accuracy. The public demos use fictional data and browser-only simulations; the actual backends run via the repositories' local setup instructions.
+
+## Engineering interests
+
+- **Backend:** Java 21, Spring Boot, Spring Security, REST APIs, SQL, PostgreSQL, MySQL, Flyway.
+- **Distributed systems:** Kafka, transactional outbox, idempotency, concurrency control, Redis caching and queues.
+- **Platform and quality:** AWS, Docker, Kubernetes, GitHub Actions, integration testing, k6, Prometheus and Grafana.
+- **Full-stack and retrieval:** React, TypeScript, Python, FastAPI, BM25, vector search and ranking evaluation.
 
 ## Experience
 
@@ -34,4 +41,4 @@ Multi-tenant APIs, rate limiting, OAuth2, caching and database indexing.
 
 **Education:** PG-DAC, C-DAC Mumbai (2024) · B.E. Mechanical Engineering, D. Y. Patil College of Engineering, Pune (2023).
 
-I used AI assistance for parts of the code, tests and documentation in these projects.
+AI assistance contributed to parts of the code, tests and documentation in these projects.

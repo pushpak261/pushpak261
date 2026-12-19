@@ -1,0 +1,22 @@
+name: Portfolio demo checks
+on:
+  push:
+    paths:
+      - 'docs/**'
+      - 'tests/**'
+      - '.github/workflows/portfolio-checks.yml'
+  pull_request:
+    paths:
+      - 'docs/**'
+      - 'tests/**'
+      - '.github/workflows/portfolio-checks.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test browser simulation behavior
+        run: node --test tests/demo.test.cjs
