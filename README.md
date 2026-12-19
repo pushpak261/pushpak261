@@ -26,11 +26,11 @@ The [k6 CI benchmark](https://github.com/pushpak261/java-transaction-ledger/acti
 
 **Spring Boot · React · MySQL · Spring Data JPA · Docker**
 
-In an earlier version of checkout, the browser could set the order total. The server now loads the distinct products in one batch and calculates each line from the catalog price. The test sends 0.01 for three units priced at 12.35 each and checks that the order passed to the repository totals **37.05**.
+SportsHub is a React storefront with a Spring Boot commerce API. Checkout calculates prices from the catalog and reserves inventory in a single transaction. Product rows are locked in ID order; duplicate cart lines cannot bypass the stock limit.
 
-For order history, the API uses JPA specifications to combine filters and a fetch join to load a customer’s orders with their products.
+A database integration test submits 40 purchase attempts for 10 available units with eight concurrent workers and checks for exactly 10 persisted orders, zero stock and correct totals. Other tests check rollback on insufficient stock, public registration privilege escalation and admin-only inventory updates. The CI workflow runs the inventory suite against MySQL 8.
 
-[Checkout code](https://github.com/pushpak261/sports-club-deployed/blob/main/src/main/java/com/ecommerce/sportshub/service/impl/OrderItemServiceImpl.java) · [Regression tests](https://github.com/pushpak261/sports-club-deployed/blob/main/src/test/java/com/ecommerce/sportshub/service/impl/CheckoutTest.java) · [Customer query](https://github.com/pushpak261/sports-club-deployed/blob/main/src/main/java/com/ecommerce/sportshub/repository/UserRepo.java) · [Docker build](https://github.com/pushpak261/sports-club-deployed/blob/main/Dockerfile)
+[Checkout code](https://github.com/pushpak261/sports-club-deployed/blob/main/src/main/java/com/ecommerce/sportshub/service/impl/OrderItemServiceImpl.java) · [Concurrency tests](https://github.com/pushpak261/sports-club-deployed/blob/main/src/test/java/com/ecommerce/sportshub/service/impl/InventoryIntegrationTest.java) · [CI results](https://github.com/pushpak261/sports-club-deployed/actions/workflows/checkout-tests.yml)
 
 ### [AI Job Discovery](https://github.com/pushpak261/ai-job-discovery)
 
