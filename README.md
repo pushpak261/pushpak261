@@ -8,11 +8,11 @@ Open to Java backend and full-stack roles. [LinkedIn](https://www.linkedin.com/i
 
 ## Selected projects
 
-### [LedgerFlow — Event-Driven Payment Ledger](https://github.com/pushpak261/java-transaction-ledger)
+### [PaymentFlow — Event-Driven Payment Simulator](https://github.com/pushpak261/java-transaction-ledger)
 
 **Java 21 · Spring Boot · PostgreSQL · Apache Kafka · Docker Compose**
 
-What happens if the broker goes offline just as a transfer completes? LedgerFlow saves the balance changes, journal entries and a pending event in one SQL transaction. A background worker delivers the event later. The balance is available immediately, while the activity view can take longer to catch up.
+What happens if the broker goes offline just as a transfer completes? PaymentFlow saves the balance changes, journal entries and a pending event in one SQL transaction. A background worker delivers the event later. The balance is available immediately, while the activity view can take longer to catch up.
 
 The tests simulate a lost acknowledgement and a failed database write. One checks that repeated delivery counts a transfer once. The other checks that a transfer rolls back if its event cannot be saved. This is a local simulation using fictional accounts.
 
