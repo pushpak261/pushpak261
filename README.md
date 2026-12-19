@@ -10,11 +10,15 @@ Open to Java backend and full-stack roles. [LinkedIn](https://www.linkedin.com/i
 
 ### [PayStream](https://github.com/pushpak261/java-transaction-ledger) · Event-driven payments
 
-**Java 21 · Spring Boot · Spring Security · PostgreSQL · Apache Kafka · Flyway · Docker Compose**
+**Java 21 · Spring Boot · PostgreSQL · Kafka · Flyway · Spring Security · Docker · Kubernetes**
 
 If a client times out and retries a payment, the account should be debited only once. PayStream’s Spring Boot API returns the original receipt when the same request arrives with the same idempotency key.
 
-In the [Docker Compose test](https://github.com/pushpak261/java-transaction-ledger/actions/runs/50451434999), the client submits the same simulated ₹12.50 transfer twice. The test waits for Kafka delivery, then checks that account activity shows **one transfer totaling ₹12.50**. Separate tests verify rollback, duplicate event delivery, concurrent payments, and that customers cannot debit another account. Flyway migration tests preserve existing balances and journal entries across schema upgrades.
+In the [Docker Compose test](https://github.com/pushpak261/java-transaction-ledger/actions/runs/50451976115), the client submits the same simulated ₹12.50 transfer twice. The test waits for Kafka delivery, then checks that account activity shows **one transfer totaling ₹12.50**. Separate tests verify rollback, duplicate event delivery, concurrent payments, and that customers cannot debit another account. Flyway migration tests preserve existing balances and journal entries across schema upgrades.
+
+The [k6 CI benchmark](https://github.com/pushpak261/java-transaction-ledger/actions/runs/50451976115) confirmed 200/200 retry receipt checks, zero HTTP failures and 17.61 ms p95 latency in a short four-user replay workload. Prometheus and Jaeger help inspect the event pipeline, while [Kubernetes and Terraform checks](https://github.com/pushpak261/java-transaction-ledger/actions/runs/50451976138) validate a local deployment and optional AWS configuration. No AWS resources have been deployed.
+
+[Operations walkthrough](https://github.com/pushpak261/java-transaction-ledger/blob/main/docs/operations.md)
 
 [Transfer service](https://github.com/pushpak261/java-transaction-ledger/blob/main/spring-api/src/main/java/dev/portfolio/ledger/api/TransferService.java) · [Outbox relay](https://github.com/pushpak261/java-transaction-ledger/blob/main/spring-api/src/main/java/dev/portfolio/ledger/api/EventRelay.java) · [Integration tests](https://github.com/pushpak261/java-transaction-ledger/blob/main/spring-api/src/test/java/dev/portfolio/ledger/api/LedgerIntegrationTest.java) · [Run with Kafka](https://github.com/pushpak261/java-transaction-ledger/tree/main/spring-api#postgresql-and-kafka) · [CI results](https://github.com/pushpak261/java-transaction-ledger/actions/workflows/spring-api-ci.yml)
 
