@@ -1,62 +1,36 @@
 # Pushpak Pandharpatte
 
-**Software Engineer · Java / Spring Boot · Microservices · AWS · Distributed Systems**
+I’m a software engineer in Pune. I work on Java and Spring Boot services at Mastek, where my work includes deploying to AWS and troubleshooting production issues.
 
-Pune, India | [LinkedIn](https://www.linkedin.com/in/pushpak261) | [Email](mailto:pushpak262001@gmail.com)
+I’m open to backend and full-stack roles. [LinkedIn](https://www.linkedin.com/in/pushpak261) · [Email](mailto:pushpak262001@gmail.com)
 
-I build backend services and full-stack applications, with professional experience delivering and maintaining enterprise microservices. My focus is reliable API design, event-driven systems, database performance, cloud deployments and maintainable code.
+## Projects
 
-**Open to Software Engineer, Java Backend Engineer and Java Full-Stack Engineer opportunities.**
+### [SportsHub](https://github.com/pushpak261/sports-club-deployed)
 
-## Professional experience
+A sports store built with Spring Boot, MySQL and React. One bug in checkout let the browser set the order total. The order service now fetches the products in one batch and calculates each line from the catalog price. The regression test sends a total of 0.01 and checks that the order saved by the service comes to 37.05.
 
-| Role | Engineering focus |
-| --- | --- |
-| **Software Engineer · Mastek** (Jun 2026–Present) | Java/Spring Boot microservices, AWS deployments, API correctness, dependency upgrades, test coverage and production troubleshooting |
-| **Software Developer · VestalCode Softwares** (Apr 2025–Sep 2025) | Multi-tenant services, API rate limiting, asynchronous integration, OAuth2, caching, database indexing and scheduled jobs |
-
-Professional experience is summarized here without publishing client source code, credentials or internal operational details.
-
-## Featured engineering portfolio
-
-### [AI-Assisted Job Discovery & Listing Risk Analysis](https://github.com/pushpak261/ai-job-discovery)
-
-Python · FastAPI · React · TypeScript · Gemini API · Docker
-
-Public portfolio edition with reviewed original skill-evidence and TF-IDF modules, an offline FastAPI demo, synthetic listings and [12 passing tests in GitHub Actions](https://github.com/pushpak261/ai-job-discovery/actions/runs/50422284887). The [sanitized full application source](https://github.com/pushpak261/ai-job-discovery/tree/main/job-discovery-platform) includes the React/TypeScript dashboard, FastAPI backend, optional Gemini integration, modular services and original test suites. Private operational data and history are excluded.
-
-[Runnable source](https://github.com/pushpak261/ai-job-discovery) · [Original architecture case study](case-studies/ai-job-discovery.md) · [Automated checks](https://github.com/pushpak261/ai-job-discovery/actions)
-
-### [SportsHub — Java commerce platform](https://github.com/pushpak261/sports-club-deployed)
-
-Java 21 · Spring Boot · Spring Security · Spring Data JPA · MySQL · React · Docker
-
-- Transactional order processing, DTO-based APIs and JWT authentication.
-- Batch product retrieval, fetch-join queries, database indexing and Caffeine caching.
-- Paginated order filtering using JPA specifications; multi-stage container build.
-- [Engineering case study](https://github.com/pushpak261/sports-club-deployed#engineering-decisions) · [Application source](https://github.com/pushpak261/sports-club-deployed/tree/main/src)
-- [Order-correctness proposal](https://github.com/pushpak261/sports-club-deployed/pull/1) with regression tests and [successful CI](https://github.com/pushpak261/sports-club-deployed/actions/runs/50360449509) (draft, pending business-rule review).
+[Order service](https://github.com/pushpak261/sports-club-deployed/blob/main/src/main/java/com/ecommerce/sportshub/service/impl/OrderItemServiceImpl.java) · [Checkout tests](https://github.com/pushpak261/sports-club-deployed/blob/main/src/test/java/com/ecommerce/sportshub/service/impl/CheckoutTest.java)
 
 ### [Java Transaction Ledger](https://github.com/pushpak261/java-transaction-ledger)
 
-Java 21 · Spring Boot · JDBC · Database transactions · Idempotency
+What happens if a transfer succeeds but the client times out? In this Java 21 simulation, retrying the same request with the same key returns the first receipt. The tests also cover two withdrawals competing for the same balance. A separate Spring Boot version uses JDBC transactions and row locks.
 
-- Dependency-free, AI-assisted portfolio reference implementation with balanced journal entries, exact minor-unit arithmetic and immutable snapshots.
-- 12 core Java tests and 8 Spring Boot integration tests passed in GitHub Actions, including concurrent retries and competing transfers.
-- [Transactional REST API](https://github.com/pushpak261/java-transaction-ledger/tree/main/spring-api) demonstrates JDBC transactions, relational constraints, and database row locking using H2.
-- [Design trade-offs](https://github.com/pushpak261/java-transaction-ledger/blob/main/docs/design-notes.md) · [CI workflow](https://github.com/pushpak261/java-transaction-ledger/actions)
+[Concurrency tests](https://github.com/pushpak261/java-transaction-ledger/blob/main/src/test/java/dev/portfolio/ledger/LedgerTest.java) · [Try the REST API](https://github.com/pushpak261/java-transaction-ledger/tree/main/spring-api) · [Design notes](https://github.com/pushpak261/java-transaction-ledger/blob/main/docs/design-notes.md)
 
-## Technical toolkit
+### [AI Job Discovery](https://github.com/pushpak261/ai-job-discovery)
 
-| Area | Technologies and concepts |
-| --- | --- |
-| Java & backend | Java 17/21, Spring Boot, Spring MVC, JPA/Hibernate, Spring Security, REST, OAuth2/JWT |
-| Distributed systems | Microservices, Kafka, RabbitMQ, AWS SQS, rate limiting, retries, circuit breakers |
-| Data | PostgreSQL, MySQL, MongoDB, Redis, Valkey, indexing, caching |
-| Cloud & delivery | AWS, Docker, Kubernetes, Jenkins, GitHub Actions |
-| Quality & observability | JUnit, Mockito, API testing, SonarQube, Prometheus, Grafana, structured logging |
-| Frontend & AI | React, JavaScript/TypeScript, Python, FastAPI, Gemini API |
-| Fundamentals | Data structures, algorithms, object-oriented design, SOLID, LLD/HLD |
+A Python and React app for comparing job listings with a skills profile. A tricky case is when two copies of a listing disagree. If only one mentions a registration fee, dropping that copy can hide the warning. The offline ranker checks both descriptions and shows which listings contributed to the result.
+
+[Ranking code](https://github.com/pushpak261/ai-job-discovery/blob/main/job_discovery/pipeline.py) · [Duplicate tests](https://github.com/pushpak261/ai-job-discovery/blob/main/tests/test_duplicates.py) · [Full application](https://github.com/pushpak261/ai-job-discovery/tree/main/job-discovery-platform) · [Case study](case-studies/ai-job-discovery.md)
+
+## Experience
+
+**Mastek** · Software Engineer · Jun 2026–present  
+Spring Boot microservices, AWS deployments, API testing and production support.
+
+**VestalCode Softwares** · Software Developer · Apr–Sep 2025  
+Multi-tenant APIs, rate limiting, OAuth2, caching and database indexing.
 
 ## Education
 
@@ -64,6 +38,4 @@ PG-DAC, Centre for Development of Advanced Computing (C-DAC), Mumbai · 2024
 
 B.E. Mechanical Engineering, D. Y. Patil College of Engineering, Pune · 2023
 
----
-
-Interested in backend engineering, cloud-native services and high-scale product systems. [Let's connect on LinkedIn](https://www.linkedin.com/in/pushpak261).
+I used AI assistance for parts of the code, tests and documentation in these projects.
