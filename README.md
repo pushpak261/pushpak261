@@ -8,15 +8,15 @@ Open to Java backend and full-stack roles. [LinkedIn](https://www.linkedin.com/i
 
 ## Selected projects
 
-### [Java Transaction Ledger](https://github.com/pushpak261/java-transaction-ledger)
+### [LedgerFlow — Event-Driven Payment Ledger](https://github.com/pushpak261/java-transaction-ledger)
 
-**Java 21 · Spring Boot · REST · JDBC · SQL · H2**
+**Java 21 · Spring Boot · PostgreSQL · Apache Kafka · Docker Compose**
 
-A transfer can fail after both balances have changed. In the simulation’s rollback test, a temporary database constraint deliberately rejects the last journal entry. The integration test checks that both balances return to their starting values and that no partial receipt or debit survives. It then retries the transfer twice with the same key and checks that the money moves once.
+What happens if the broker goes offline just as a transfer completes? LedgerFlow saves the balance changes, journal entries and a pending event in one SQL transaction. A background worker delivers the event later. The balance is available immediately, while the activity view can take longer to catch up.
 
-The API locks one shared database row for each transfer. That makes competing withdrawals easy to reason about, but it also makes unrelated transfers wait for each other.
+The tests simulate a lost acknowledgement and a failed database write. One checks that repeated delivery counts a transfer once. The other checks that a transfer rolls back if its event cannot be saved. This is a local simulation using fictional accounts.
 
-[Transfer service](https://github.com/pushpak261/java-transaction-ledger/blob/main/spring-api/src/main/java/dev/portfolio/ledger/api/TransferService.java) · [SQL schema](https://github.com/pushpak261/java-transaction-ledger/blob/main/spring-api/src/main/resources/schema.sql) · [Rollback and concurrency tests](https://github.com/pushpak261/java-transaction-ledger/blob/main/spring-api/src/test/java/dev/portfolio/ledger/api/LedgerIntegrationTest.java) · [Passing test run](https://github.com/pushpak261/java-transaction-ledger/actions/runs/50426309257) · [Run the API](https://github.com/pushpak261/java-transaction-ledger/tree/main/spring-api)
+[Transfer service](https://github.com/pushpak261/java-transaction-ledger/blob/main/spring-api/src/main/java/dev/portfolio/ledger/api/TransferService.java) · [Outbox relay](https://github.com/pushpak261/java-transaction-ledger/blob/main/spring-api/src/main/java/dev/portfolio/ledger/api/EventRelay.java) · [Integration tests](https://github.com/pushpak261/java-transaction-ledger/blob/main/spring-api/src/test/java/dev/portfolio/ledger/api/LedgerIntegrationTest.java) · [Run with Kafka](https://github.com/pushpak261/java-transaction-ledger/tree/main/spring-api#postgresql-and-kafka) · [CI results](https://github.com/pushpak261/java-transaction-ledger/actions/workflows/spring-api-ci.yml)
 
 ### [SportsHub](https://github.com/pushpak261/sports-club-deployed)
 
