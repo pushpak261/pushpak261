@@ -50,7 +50,7 @@ Multipart upload, retrieval, download and deletion APIs with dedicated service a
 
 Python · Django REST Framework · SQLite
 
-REST CRUD, pagination and filtering, with PDF and Excel exports.
+REST CRUD, pagination and filtering, with PDF and Excel exports. Reproducible dependency setup and four API regression tests; [CI passed](https://github.com/pushpak261/inventory-management/actions/runs/50421473712).
 
 ### [Interactive map and profile explorer](https://github.com/pushpak261/bynry-jobs)
 
