@@ -52,17 +52,13 @@ Python · Django REST Framework · SQLite
 
 REST CRUD, pagination and filtering, with PDF and Excel exports. Reproducible dependency setup and four API regression tests; [CI passed](https://github.com/pushpak261/inventory-management/actions/runs/50421473712).
 
-### [Interactive map and profile explorer](https://github.com/pushpak261/bynry-jobs)
-
-React · Leaflet · Geocoding
-
-Searchable profiles, geographic visualization, interactive map navigation and profile administration.
-
-### [AI-assisted job discovery — engineering case study](case-studies/ai-job-discovery.md)
+### [AI-Assisted Job Discovery & Listing Risk Analysis](https://github.com/pushpak261/ai-job-discovery)
 
 Python · FastAPI · React · TypeScript · Gemini API · Docker
 
-Relevance ranking, listing deduplication, scam-risk signals, optional AI matching, provider reliability and automated test coverage. The case study documents the architecture and distinguishes recorded single-run observations from reproducible benchmarks.
+Public portfolio edition with reviewed original skill-evidence and TF-IDF modules, an offline FastAPI demo, synthetic listings and 12 local passing tests. The full private project includes optional AI matching, provider reliability and dashboard workflows.
+
+[Runnable source](https://github.com/pushpak261/ai-job-discovery) · [Original architecture case study](case-studies/ai-job-discovery.md) · [Automated checks](https://github.com/pushpak261/ai-job-discovery/actions)
 
 ## Technical toolkit
 
