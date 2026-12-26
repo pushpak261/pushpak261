@@ -14,6 +14,8 @@ I deploy and troubleshoot Spring Boot services at work. My portfolio explores ho
 | **[Sports Club](https://github.com/pushpak261/sports-club)** | Checkout must reserve stock atomically without overselling. React, Spring Boot, MySQL, Redis and Kafka. | [Checkout service](https://github.com/pushpak261/sports-club/blob/main/src/main/java/com/ecommerce/sportshub/service/impl/OrderItemServiceImpl.java) · [Inventory tests](https://github.com/pushpak261/sports-club/blob/main/src/test/java/com/ecommerce/sportshub/service/impl/InventoryIntegrationTest.java) · [Demo](https://pushpak261.github.io/pushpak261/#sports-club) |
 | **[AI Job Discovery](https://github.com/pushpak261/ai-job-discovery)** | Retrieval must preserve exact evidence and recover abandoned jobs. Python, FastAPI, BM25, Qdrant, Redis Streams and React. | [Semantic retrieval](https://github.com/pushpak261/ai-job-discovery/blob/main/job_discovery/semantic.py) · [Semantic tests](https://github.com/pushpak261/ai-job-discovery/blob/main/tests/test_semantic.py) · [Demo](https://pushpak261.github.io/pushpak261/#ai-job-discovery) |
 
+**For developers:** [Try PayStream’s offline journal checker](https://github.com/pushpak261/paystream/blob/main/docs/journal-audit.md) with sample transfers, or [contribute a regression case](https://github.com/pushpak261/paystream/blob/main/CONTRIBUTING.md). PayStream is [MIT licensed](https://github.com/pushpak261/paystream/blob/main/LICENSE).
+
 ## Reproducible evidence
 
 | Project | Controlled CI result | Checks |
