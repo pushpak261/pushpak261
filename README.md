@@ -14,7 +14,11 @@ I deploy and troubleshoot Spring Boot services at work. My portfolio explores ho
 | **[Sports Club](https://github.com/pushpak261/sports-club)** | Checkout must reserve stock atomically without overselling. React, Spring Boot, MySQL, Redis and Kafka. | [Checkout service](https://github.com/pushpak261/sports-club/blob/main/src/main/java/com/ecommerce/sportshub/service/impl/OrderItemServiceImpl.java) · [Inventory tests](https://github.com/pushpak261/sports-club/blob/main/src/test/java/com/ecommerce/sportshub/service/impl/InventoryIntegrationTest.java) · [Demo](https://pushpak261.github.io/pushpak261/#sports-club) |
 | **[AI Job Discovery](https://github.com/pushpak261/ai-job-discovery)** | Retrieval must preserve exact evidence and recover abandoned jobs. Python, FastAPI, BM25, Qdrant, Redis Streams and React. | [Semantic retrieval](https://github.com/pushpak261/ai-job-discovery/blob/main/job_discovery/semantic.py) · [Semantic tests](https://github.com/pushpak261/ai-job-discovery/blob/main/tests/test_semantic.py) · [Demo](https://pushpak261.github.io/pushpak261/#ai-job-discovery) |
 
-**For developers:** [Try PayStream’s offline journal checker](https://github.com/pushpak261/paystream/blob/main/docs/journal-audit.md) with sample transfers, or [contribute a regression case](https://github.com/pushpak261/paystream/blob/main/CONTRIBUTING.md). PayStream is [MIT licensed](https://github.com/pushpak261/paystream/blob/main/LICENSE).
+**Try the code locally** — all three projects are MIT-licensed: [PayStream](https://github.com/pushpak261/paystream/blob/main/LICENSE) · [Sports Club](https://github.com/pushpak261/sports-club/blob/main/LICENSE) · [AI Job Discovery](https://github.com/pushpak261/ai-job-discovery/blob/main/LICENSE).
+
+- [Reconcile a sample journal](https://github.com/pushpak261/paystream/blob/main/docs/journal-audit.md) with JDK 21 and Bash. Try a stale closing balance and see why the check fails.
+- [Run a two-buyer checkout race](https://github.com/pushpak261/sports-club/blob/main/CONTRIBUTING.md#reproduce-a-checkout-problem) with JDK 21. Two buyers want the last racket; only one order should commit.
+- [Trace a fee warning across duplicate listings](https://github.com/pushpak261/ai-job-discovery/blob/main/CONTRIBUTING.md#try-a-duplicate-listing) with Python 3.12. The warning changes while the match score stays the same.
 
 ## Reproducible evidence
 
